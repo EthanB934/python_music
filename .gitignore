@@ -1,0 +1,5 @@
+.roo/
+.vscode/
+.roomodes
+generate_mcp_yaml.py
+*.sh
